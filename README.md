@@ -94,7 +94,7 @@ A few products accounted for the highest number of purchases.
 Discounts significantly influenced customer purchases.
 ▶️ How to Run
 Clone the repository
-git clone https://github.com/your-username/customer-behavior-analysis.git
+git clone https://github.com/dharatitarar/customer-behavior-analysis.git
 Install required libraries
 pip install pandas numpy matplotlib
 Run the Python notebook
